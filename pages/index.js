@@ -11,6 +11,7 @@ export default function Index() {
     <>
       <Head>
         <title>{meta.title}</title>
+        <meta name="description" content={meta.description} />
       </Head>
       <div className="p-6 lg:p-20 max-w-4xl m-auto w-full">
         <Hero />

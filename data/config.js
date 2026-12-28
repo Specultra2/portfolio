@@ -1,11 +1,12 @@
 export const meta = {
-  title: 'Imran Syafiq - Software Engineer',
-  description: 'Hey, I\'m Syafiq. I\'m a Software Engineer, I love to build mobile application web application and api development'
-}
+  title: 'Imran Syafiq - Security Analyst',
+  description:
+    "Hey, I'm Imran Syafiq. I'm a Security Analyst focusing on SOC operations and vulnerability analysis."
+};
 
 export const hero = {
   title: "Hey there! I'm Imran Syafiq",
-  desc: "I'm a Software Engineer and I love to build mobile application and web application and api development"
+  desc: "I'm a Security Analyst focusing on SOC operations and vulnerability analysis."
 };
 
 export const projects = {
