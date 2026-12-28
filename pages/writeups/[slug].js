@@ -176,14 +176,14 @@ function renderBlock(block, idx) {
       return (
         <div
           key={idx}
-          className="my-6 rounded-xl border border-lightText border-opacity-40 bg-gray-50 dark:bg-zinc-950 overflow-hidden"
+          className="my-6 rounded-xl border border-lightText border-opacity-40 bg-gray-100 dark:bg-zinc-900 overflow-hidden"
         >
           {block.lang && block.lang !== 'text' && (
-            <div className="px-4 py-1.5 text-xs uppercase tracking-wider border-b border-lightText border-opacity-25 text-lightText font-mono">
+            <div className="px-4 py-1.5 text-xs uppercase tracking-wider border-b border-lightText border-opacity-25 bg-gray-200 dark:bg-zinc-800 text-gray-700 dark:text-gray-300 font-mono">
               {block.lang}
             </div>
           )}
-          <pre className="p-4 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed text-black dark:text-gray-200">
+          <pre className="p-4 overflow-x-auto text-xs sm:text-sm font-mono leading-relaxed text-gray-900 dark:text-gray-100">
             <code>{block.code}</code>
           </pre>
         </div>
@@ -199,7 +199,7 @@ function renderBlock(block, idx) {
           <table className="w-full text-left border-collapse text-sm">
             {hasHeaderText && (
               <thead>
-                <tr className="border-b border-lightText border-opacity-40 bg-gray-50 dark:bg-zinc-950">
+                <tr className="border-b border-lightText border-opacity-40 bg-gray-100 dark:bg-zinc-900">
                   {block.header.map((cell, cIdx) => (
                     <th
                       key={cIdx}
@@ -251,7 +251,7 @@ function renderBlock(block, idx) {
 }
 
 export default function WriteupPage({ writeup }) {
-  const { theme, setTheme } = useTheme();
+  const { resolvedTheme, setTheme } = useTheme();
 
   if (!writeup) return null;
 
@@ -277,7 +277,7 @@ export default function WriteupPage({ writeup }) {
             height={28}
             alt="Toggle theme"
             className="cursor-pointer toggleTheme"
-            onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}
+            onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
           />
         </div>
 
