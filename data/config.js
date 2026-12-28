@@ -21,6 +21,23 @@ export const projects = {
   ]
 };
 
+export const writeups = {
+  title: 'Security Write-ups',
+  desc: 'Technical security research, vulnerability analyses, and proof-of-concept notes.',
+  items: [
+    {
+      slug: 'cve-2026-114015',
+      title: 'CVE-2026-114015: When Apple Validated the Wrong Certificate',
+      description:
+        'A practical proof of concept for the Apple TLS certificate-validation bypass in libboringssl — and the personal data left readable inside "encrypted" traffic.',
+      date: '28 December 2026',
+      readTime: '12 min read',
+      badge: 'CVSS 8.1 High',
+      tags: ['CVE-2026-114015', 'Apple TLS', 'BoringSSL', 'iOS / macOS', 'Security Research']
+    }
+  ]
+};
+
 export const stack = {
   title: 'My Stack',
   stack: [
