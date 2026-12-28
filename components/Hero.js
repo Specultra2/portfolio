@@ -12,6 +12,7 @@ export default function Hero() {
             src="/static/dp.jpg"
             layout="fill"
             objectFit="cover"
+            objectPosition="50% 15%"
             alt="Syafiq"
           />
         </div>
